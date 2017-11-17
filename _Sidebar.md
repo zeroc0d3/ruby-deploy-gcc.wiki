@@ -1,0 +1,25 @@
+[![ZeroC0D3|height=210px|width=210px](https://github.com/zeroc0d3/ruby-deploy-gcc/wiki/zeroc0d3-avatar.png)](https://https://github.com/zeroc0d3lab)
+
+ Ruby Deploy GCC
+=================
+
+- [[Home]]
+- [[Dashboard]]
+- [[Folder-Structure]]
+- [[Roadmap]]
+- [[Configuration]]
+- [[Nginx]]
+- [[Logrotate]]
+- [[Logs]]
+- [[Migration]]
+- [[Deploy]]
+- [[Deployment-Process]]
+- [[Service-Faye]]
+- [[Service-MongoDB]]
+- [[Service-Pushr]]
+- [[Service-Redis]]
+- [[Service-Sidekiq]]
+- [[Maintenance]]
+
+### Help
+- [Slack](https://zeroc0d3lab.slack.com)
