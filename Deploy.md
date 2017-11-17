@@ -1,6 +1,6 @@
 ## Deploy
 
-### Development 
+### Development / Staging
 1. SSH username to VPS Staging
    ```
    ssh [username]@[vps_staging_ip]
