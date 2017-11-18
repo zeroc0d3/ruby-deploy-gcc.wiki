@@ -1,4 +1,4 @@
-[![ZeroC0D3|height=210px|width=210px](https://github.com/zeroc0d3/ruby-deploy-gcc/wiki/zeroc0d3-avatar.png)](https://https://github.com/zeroc0d3lab)
+[![ZeroC0D3|height=210px|width=210px](https://github.com/zeroc0d3/ruby-deploy-gcc/wiki/zeroc0d3-avatar.png)](https://github.com/zeroc0d3lab)
 
  Ruby Deploy GCC
 =================

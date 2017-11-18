@@ -4,8 +4,8 @@ Alternative Ruby & Rails Deployment Tools Build With GNU C (GCC)
 
 ![Deploy](https://github.com/zeroc0d3/ruby-deploy-gcc/blob/master/snapshot/deploy_process1.png)
 
-Build & Test with
-* GNU C Version `gcc -v`:
+## Build & Test
+* GNU C (`gcc -v`)
   ```
   Using built-in specs.
   COLLECT_GCC=gcc

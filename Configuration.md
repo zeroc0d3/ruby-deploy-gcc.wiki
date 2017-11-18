@@ -5,8 +5,10 @@
 /usr/bin/ssh-keygen -t rsa -b 4096 -C "zeroc0d3.team@gmail.com" -f $HOME/.ssh/id_rsa -q -N "";
 ```
 
-### Server Configuration
+### Rails Configuration
 1. Clone this repository
+
+#### Amazon Web Service (AWS) 
 2. Configure AWS at `config/aws.yml`
 ```yaml
 default: &default
@@ -31,7 +33,8 @@ production:
   <<: *default
 ```
 
-3. Configure MySQL at `config/database-[environment].yml`
+#### MySQL [Optional]
+3. Configure MySQL at `config/database.yml`
 ```yaml
 #################################
 #   MySQL                       #
@@ -75,7 +78,8 @@ production:
   database: rb_deploy_pro
 ```
 
-4. Configure PostgreSQL at `config/database-[environment].yml`
+#### PostgreSQL [Optional]
+3. Configure PostgreSQL at `config/database.yml`
 ```yaml
 #################################
 #   PostgreSQL                  #
@@ -118,34 +122,36 @@ production:
   database: rb_deploy_pro
 ```
 
-5. Configure SQLite at `config/database-[environment].yml`
+#### SQLite [Optional]
+3. Configure SQLite at `config/database.yml`
 ```yaml
 #################################
 #   SQLite                      #
 #################################
-sqlite_default: &sqlite_default
+default: &default
   adapter: sqlite3
   pool: 5
   timeout: 5000
 
-sqlite_development:
-  <<: *sqlite_default
+development:
+  <<: *default
   database: db/rb_deploy.db
 
-sqlite_test:
-  <<: *sqlite_default
+test:
+  <<: *default
   database: db/rb_deploy.db
 
-sqlite_staging:
-  <<: *sqlite_default
+staging:
+  <<: *default
   database: db/rb_deploy.db
 
-sqlite_production:
-  <<: *sqlite_default
+production:
+  <<: *default
   database: db/rb_deploy_pro.db
 ```
 
-6. Configure MongoDB at `config/mongoid.yml`
+#### MongoDB
+4. Configure MongoDB at `config/mongoid.yml`
 ```yaml
 production:
   clients:
@@ -157,7 +163,8 @@ production:
   options:
 ```
 
-6. Configure Pushr at `config/pushr-[environment].yml`
+### Pushr
+5. Configure Pushr at `config/pushr-[environment].yml`
 ```yaml
 - type: Pushr::ConfigurationApns
   app: pushr-[environment]
@@ -167,7 +174,9 @@ production:
   certificate: apn-certs/[environment].pem
   certificate_password: [password]
 ```
-7. Configure Secret at `config/secrets.yml`
+
+### Secrets Key
+6. Configure Secret at `config/secrets.yml`
 ```yaml
 # Be sure to restart your server when you modify this file.
 
@@ -197,7 +206,8 @@ production:
   secret_token: [secret_token]
 ```
 
-8. Configure Sidekiq at `config/sidekiq.yml`
+### Sidekiq
+7. Configure Sidekiq at `config/sidekiq.yml`
 ```yaml
 :concurrency: 5
 :pidfile: tmp/pids/sidekiq.pid
@@ -216,15 +226,16 @@ production:
   - default
 ```
 
-9. Configure Yourub at `config/yourub.yml`
+### Yourub
+8. Configure Yourub at `config/yourub.yml`
 ```yaml
 yourub_defaults: &yourub_defaults
-  developer_key: '[developer_key]'
-  youtube_api_service_name: 'youtube'
-  youtube_api_version: 'v3'
-  application_name: 'yourub'
-  application_version: '0.1'
-  log_level: WARN
+developer_key: '[developer_key]'
+youtube_api_service_name: 'youtube'
+youtube_api_version: 'v3'
+application_name: 'yourub'
+application_version: '0.1'
+log_level: WARN
 
 development:
   <<: *yourub_defaults
@@ -239,7 +250,8 @@ production:
   <<: *yourub_defaults
 ```
 
-10. Configure Dot Environment `[root]/.env` (dot env)
+### Dot Env
+9. Configure Dot Environment `[root]/.env` (dot env)
 ```
 AWS_SES_USERNAME=
 AWS_SES_PASSWORD=
@@ -270,7 +282,8 @@ FTP_FOLDER=zerc0d3_team
 FTP_PASSWORD=zeroc0d3_team
 ```
 
-11. Configure Faye at `[root]/faye.ru`
+### Faye
+10. Configure Faye at `[root]/faye.ru`
 ```ruby
 require 'faye'
 require File.expand_path('../../current/config/initializers/faye.rb', __FILE__)
@@ -296,12 +309,12 @@ server.add_extension(ServerAuth.new)
 run server
 ```
 
-12. Generate secret key for `config/secret.yml`
+11. Generate secret key for `config/secret.yml`
 ```ruby
 bundle exec bin/rake secret
 ```
 
-13. Install dependency
+12. Install dependency
 ```ruby
 bundle install
 ```

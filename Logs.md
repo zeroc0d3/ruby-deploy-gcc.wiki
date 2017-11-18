@@ -1,6 +1,6 @@
 ## Log Path
 
-Default location of system log services
+Default location of log path
 
 ```
 SYS_LOG_NGINX_ERROR  = "/var/log/nginx/error.log";         ## Path Log NGINX Error
