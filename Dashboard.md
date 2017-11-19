@@ -1,7 +1,6 @@
 ## Dashboard
 
 $VERSION = The Latest Version Stable
-
 ```
 ==========================================================================
   ZeroC0D3 Ruby Deploy :: ver-$VERSION                                          
