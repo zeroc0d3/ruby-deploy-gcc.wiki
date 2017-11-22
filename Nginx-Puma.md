@@ -1,15 +1,15 @@
-## NGINX Configuration
+## NGINX Puma Configuration
 
 Standard configuration for NGINX at `/etc/nginx/site-available/[default]`
 
-### NGINX Development
+### NGINX for Puma Development
 ```
 upstream faye_server {
   server dev.zeroc0d3lab.com:9292;
 }
 
 upstream staging {
-  server unix:/home/zeroc0d3/zeroc0d3-deploy/current/tmp/sockets/unicorn-staging.socket fail_timeout=0;
+  server unix:/home/zeroc0d3/zeroc0d3-deploy/current/tmp/sockets/puma-staging.socket fail_timeout=0;
 }
 
 server {
@@ -23,7 +23,7 @@ server {
   underscores_in_headers on;
 
   error_page 500 /500.html;
-  try_files /system/maintenance.html $uri/index.html $uri @unicorn;
+  try_files /system/maintenance.html $uri/index.html $uri @puma;
 
   location ~ ^/(assets)/ {
     root /home/zeroc0d3/zeroc0d3-deploy/current/public;
@@ -33,7 +33,7 @@ server {
     break;
   }
 
-  location @unicorn {
+  location @puma {
     proxy_set_header X-Request-Start "t=${msec}000";
     proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
     proxy_set_header X-Real-IP $remote_addr;
@@ -74,7 +74,7 @@ server{
   send_timeout 120;
 
   error_page 500 /500.html;
-  try_files /system/maintenance.html $uri/index.html $uri @unicorn;
+  try_files /system/maintenance.html $uri/index.html $uri @puma;
 
   location ~ ^/(assets)/ {
     root /home/zeroc0d3/staging/public;
@@ -84,7 +84,7 @@ server{
     break;
   }
 
-  location @unicorn {
+  location @puma {
     proxy_set_header X-Forwarded-Proto https;
     proxy_set_header X-Request-Start "t=${msec}000";
     proxy_set_header X-Forwarded-Forr $proxy_add_x_forwarded_for;
@@ -113,14 +113,14 @@ server{
 }
 ```
 
-### NGINX Production
+### NGINX for Puma Production
 ```
 upstream faye_server {
   server zeroc0d3lab.com:9292;
 }
 
 upstream production {
-  server unix:/home/deploy/rb_deploy/current/tmp/sockets/unicorn-production.socket fail_timeout=0;
+  server unix:/home/deploy/rb_deploy/current/tmp/sockets/puma-production.socket fail_timeout=0;
 }
 
 server {
@@ -134,7 +134,7 @@ server {
   underscores_in_headers on;
 
   error_page 500 /500.html;
-  try_files /system/maintenance.html $uri/index.html $uri @unicorn;
+  try_files /system/maintenance.html $uri/index.html $uri @puma;
 
   location ~ ^/(assets)/ {
     root /home/deploy/rb_deploy/current/public;
@@ -144,7 +144,7 @@ server {
     break;
   }
 
-  location @unicorn {
+  location @puma {
     proxy_set_header X-Request-Start "t=${msec}000";
     proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
     proxy_set_header X-Real-IP $remote_addr;
@@ -185,7 +185,7 @@ server{
   send_timeout 120;
 
   error_page 500 /500.html;
-  try_files /system/maintenance.html $uri/index.html $uri @unicorn;
+  try_files /system/maintenance.html $uri/index.html $uri @puma;
 
   location ~ ^/(assets)/ {
     root /home/deploy/rb_deploy/public;
@@ -195,7 +195,7 @@ server{
     break;
   }
 
-  location @unicorn {
+  location @puma {
     proxy_set_header X-Forwarded-Proto https;
     proxy_set_header X-Request-Start "t=${msec}000";
     proxy_set_header X-Forwarded-Forr $proxy_add_x_forwarded_for;
