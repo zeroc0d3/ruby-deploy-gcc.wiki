@@ -1,7 +1,7 @@
 ## Dashboard
 
-$VERSION = The Latest Version Stable
-$WEB_SERVER = PUMA (default)
+* $VERSION = The Latest Version Stable
+* $WEB_SERVER = PUMA (default)
 
 ```
 ==========================================================================
