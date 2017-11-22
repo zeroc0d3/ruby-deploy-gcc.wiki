@@ -309,12 +309,25 @@ server.add_extension(ServerAuth.new)
 run server
 ```
 
+### Secret Token
 11. Generate secret key for `config/secret.yml`
 ```ruby
 bundle exec bin/rake secret
 ```
 
+### Dependencies
 12. Install dependency
 ```ruby
 bundle install
+```
+
+### Web Server
+13. Web Server Configuration (**USER CONFIGURATION** @ rb_deploy.c)
+* Puma 
+```
+int CONF_WEB_SERVER = 2;       // Default Running Webserver (1 = Unicorn, 2 = Puma / default)
+```
+* Unicorn 
+```
+int CONF_WEB_SERVER = 1;       // Default Running Webserver (1 = Unicorn, 2 = Puma / default)
 ```
