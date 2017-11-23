@@ -7,7 +7,7 @@ mysqldump -h [hostname] --port=[port] -u [user_db] -p [db_name] > [dump.sql]
 ``` 
 * Restore MySQL
 ```
-mysql -h [hostname] -u [user_db] -p [db_name] < [dump.sql]
+mysql -h [hostname] -u [user_db] -p [db_name] < [dump.sql]   # (Type your password after ENTER)
 ```
 * Port MySQL
 ```
@@ -28,7 +28,7 @@ pg_dump --dbname=postgresql://[user_db]:[password]@[hostname]:[port]/[db_name] >
 * Restore Postgresql
 ```
 sudo -i -u postgres
-psql -U [user_db] [db_name] < [dump.sql]
+psql -h [hostname] -U [user_db] -W [db_name] < [dump.sql]    # (Type your password after ENTER)
 ```
 * Port PostgreSQL
 ```
