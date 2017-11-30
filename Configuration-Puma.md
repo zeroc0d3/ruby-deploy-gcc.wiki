@@ -107,3 +107,32 @@ objc[1594]: +[__NSPlaceholderDictionary initialize] may have been in progress in
 ```
 export OBJC_DISABLE_INITIALIZE_FORK_SAFETY=YES
 ```
+
+### Using `binding.pry`
+* Install gem `pry-remote`
+  ```ruby
+  gem install pry-remote
+  ```
+* You can add also into `Gemfile`
+  ```ruby
+  group :development, :test do
+    gem 'byebug'
+    gem 'binding_of_caller'
+    gem 'pry-rails'
+    gem 'pry-remote'
+    gem 'annotate'
+  end
+  ```
+* Install your bundle
+  ```ruby
+  bundle install
+  ```
+* Remove or comment on line:
+  ```ruby
+  #stdout_redirect   "#{ root }/log/puma.log"
+  ```
+* Restart your puma server
+  ```ruby
+  bundle exec rails s puma      # or
+  bundle exec rails s puma RAILS_ENV=development 
+  ```
