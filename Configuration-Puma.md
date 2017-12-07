@@ -14,7 +14,7 @@ environment rails_env
 
 pidfile           "#{ root }/tmp/pids/puma.pid"
 stdout_redirect   "#{ root }/log/puma.log"
-bind              "unix://#{ root }/tmp/sockets/puma-production.socket"
+bind              "unix://#{ root }/tmp/sockets/puma-staging.socket"
 state_path        "#{ root }/tmp/pids/puma.state"
 rackup            DefaultRackup
 port              ENV['PORT'] || 3000
