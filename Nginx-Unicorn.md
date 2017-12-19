@@ -25,6 +25,15 @@ server {
   error_page 500 /500.html;
   try_files /system/maintenance.html $uri/index.html $uri @unicorn;
 
+  proxy_http_version 1.1;
+  chunked_transfer_encoding off;
+  proxy_buffering off;
+  proxy_cache off;
+
+  proxy_connect_timeout 43200000;
+  proxy_read_timeout    43200000;
+  proxy_send_timeout    43200000;
+
   location ~ ^/(assets)/ {
     root /home/zeroc0d3/zeroc0d3-deploy/current/public;
     gzip_static on;
@@ -75,6 +84,15 @@ server{
 
   error_page 500 /500.html;
   try_files /system/maintenance.html $uri/index.html $uri @unicorn;
+
+  proxy_http_version 1.1;
+  chunked_transfer_encoding off;
+  proxy_buffering off;
+  proxy_cache off;
+
+  proxy_connect_timeout 43200000;
+  proxy_read_timeout    43200000;
+  proxy_send_timeout    43200000;
 
   location ~ ^/(assets)/ {
     root /home/zeroc0d3/staging/public;
@@ -136,6 +154,15 @@ server {
   error_page 500 /500.html;
   try_files /system/maintenance.html $uri/index.html $uri @unicorn;
 
+  proxy_http_version 1.1;
+  chunked_transfer_encoding off;
+  proxy_buffering off;
+  proxy_cache off;
+
+  proxy_connect_timeout 43200000;
+  proxy_read_timeout    43200000;
+  proxy_send_timeout    43200000;
+
   location ~ ^/(assets)/ {
     root /home/deploy/rb_deploy/current/public;
     gzip_static on;
@@ -186,6 +213,15 @@ server{
 
   error_page 500 /500.html;
   try_files /system/maintenance.html $uri/index.html $uri @unicorn;
+
+  proxy_http_version 1.1;
+  chunked_transfer_encoding off;
+  proxy_buffering off;
+  proxy_cache off;
+
+  proxy_connect_timeout 43200000;
+  proxy_read_timeout    43200000;
+  proxy_send_timeout    43200000;
 
   location ~ ^/(assets)/ {
     root /home/deploy/rb_deploy/public;
