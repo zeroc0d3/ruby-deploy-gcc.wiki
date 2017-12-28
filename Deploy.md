@@ -274,3 +274,11 @@ rb_deploy               ## (after global setup access with sudo)
 
 ### **NOTES**
 * DO NOT REMOVE `NULL` in shared folder/files lists. 
+* If you're using `rvm` (Ruby Version Manager), change all: 
+  ```
+  /home/deploy/.rbenv/shims
+  ```
+  to:
+  ```
+  /usr/local/rvm/gems/ruby-[version]/bin
+  ``` 
