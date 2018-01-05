@@ -16,6 +16,7 @@
 - [[Logs]]
 - [[Migration]]
 - [[Deploy]]
+- [[Deploy-Preinstall]]
 - [[Deployment-Process]]
 - [[Service-Faye]]
 - [[Service-MongoDB]]
