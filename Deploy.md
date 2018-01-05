@@ -124,6 +124,7 @@
   char DEV_CONFIG_SIDEKIQ[512]  = "/home/zeroc0d3/zeroc0d3-deploy/current/config/sidekiq.yml";             // Development Sidekiq Config
   char DEV_CONFIG_UNICORN[512]  = "/home/zeroc0d3/zeroc0d3-deploy/current/config/unicorn/staging.rb";      // Development Unicorn Config
   char DEV_CONFIG_PUMA[512]     = "/home/zeroc0d3/zeroc0d3-deploy/current/config/puma/staging.rb";         // Development Puma Config
+  char DEV_CONFIG_RU[512]       = "/home/zeroc0d3/zeroc0d3-deploy/current/config/config.ru";               // Development config.ru Config
 
   char DEV_PID_FAYE[512]        = "/home/zeroc0d3/zeroc0d3-deploy/current/tmp/pids/faye.pid";              // Development Path PID Faye
   char DEV_PID_PUSHR[512]       = "/home/zeroc0d3/zeroc0d3-deploy/current/tmp/pids/pushr.pid";             // Development Path PID Pushr
@@ -163,7 +164,8 @@
   char PROD_CONFIG_SIDEKIQ[512] = "/home/deploy/rb_deploy/current/config/sidekiq.yml";            // Production Sidekiq Config
   char PROD_CONFIG_UNICORN[512] = "/home/deploy/rb_deploy/current/config/unicorn/production.rb";  // Production Unicorn Config
   char PROD_CONFIG_PUMA[512]    = "/home/deploy/rb_deploy/current/config/puma/production.rb";     // Production Puma Config
-
+  char PROD_CONFIG_RU[512]      = "/home/deploy/rb_deploy/current/config/config.ru";               // Production config.ru Config
+  
   char PROD_PID_FAYE[512]       = "/home/deploy/rb_deploy/current/tmp/pids/faye.pid";             // Production Path PID Faye
   char PROD_PID_PUSHR[512]      = "/home/deploy/rb_deploy/current/tmp/pids/pushr.pid";            // Production Path PID Pushr
   char PROD_PID_SIDEKIQ[512]    = "/home/deploy/rb_deploy/current/tmp/pids/sidekiq.pid";          // Production Path PID Sidekiq
