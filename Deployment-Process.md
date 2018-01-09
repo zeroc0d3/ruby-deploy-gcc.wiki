@@ -3,7 +3,7 @@
 ### Running Deployment
 * - [X] Clone Repository to Unix DateTime Release Folder
 * - [X] Checkout Branch
-* - [X] Install Bundle  (gem install bundle)
+* - [X] Install Bundle  (gem install bundler)
 * - [X] Install Package (bundle install)
 * - [X] Remove Shared Folders
 * - [X] Remove Shared Files
