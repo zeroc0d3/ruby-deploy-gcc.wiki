@@ -8,6 +8,8 @@
 - [[Folder-Structure]]
 - [[Roadmap]]
 - [[Configuration]]
+- [[Configuration-Hosts]]
+- [[Configuration-Memcached]]
 - [[Configuration-Puma]]
 - [[Configuration-Unicorn]]
 - [[Nginx-Puma]]

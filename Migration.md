@@ -20,3 +20,6 @@ bundle exec bin/rake db:seed SEED_FILES=[class_name] RAILS_ENV=[environment]
 ## Rails >= 5.0
 bundle exec bin/rails db:seed SEED_FILES=[class_name] RAILS_ENV=[environment]
 ```
+
+### Note
+* Use option `--trace` for debug
