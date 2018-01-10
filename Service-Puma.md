@@ -1,4 +1,4 @@
-## Puma
+## Puma Service
 
 * Running Puma
 ```

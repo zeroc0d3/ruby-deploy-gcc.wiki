@@ -1,4 +1,4 @@
-## Faye
+## Faye Service
 
 * Running Faye
 ```

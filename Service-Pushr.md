@@ -1,4 +1,4 @@
-## Pushr
+## Pushr Service
 
 * Running Pushr
 ```

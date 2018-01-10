@@ -1,4 +1,4 @@
-## Sidekiq
+## Sidekiq Service
 
 * Configuration Sidekiq in `config/sidekiq.yml`
 ```yaml

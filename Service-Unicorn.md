@@ -1,4 +1,4 @@
-## Unicorn
+## Unicorn Service
 
 * Running Unicorn
 ```
