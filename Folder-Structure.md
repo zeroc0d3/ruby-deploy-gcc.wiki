@@ -6,6 +6,7 @@ After successfully deploy, your application would be look's like:
 ```
 .
 ├── current -> /home/zeroc0d3/zeroc0d3-deploy/release/201711031754_1509706492
+├── afterinstall.sh
 ├── make-rb_deploy
 ├── preinstall.sh
 ├── rb_deploy
@@ -69,6 +70,7 @@ After successfully deploy, your application would be look's like:
 ```
 .
 ├── current -> /home/deploy/rb_deploy/release/201711031754_1509706492
+├── afterinstall.sh
 ├── make-rb_deploy
 ├── preinstall.sh
 ├── rb_deploy
