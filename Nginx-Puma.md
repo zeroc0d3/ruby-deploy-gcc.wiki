@@ -9,13 +9,13 @@ upstream faye_server {
 }
 
 upstream staging {
-  server unix:/home/zeroc0d3/zeroc0d3-deploy/current/tmp/sockets/puma-staging.socket fail_timeout=0;
+  server unix:/home/deploy/zeroc0d3lab.dev/current/tmp/sockets/puma-staging.socket fail_timeout=0;
 }
 
 server {
   listen 80;
   server_name dev.zeroc0d3lab.com;
-  root /home/zeroc0d3/zeroc0d3-deploy/current/public;
+  root /home/deploy/zeroc0d3lab.dev/current/public;
 
   client_max_body_size 300M;
   keepalive_timeout 120;
@@ -35,7 +35,7 @@ server {
   proxy_send_timeout    43200000;
 
   location ~ ^/(assets)/ {
-    root /home/zeroc0d3/zeroc0d3-deploy/current/public;
+    root /home/deploy/zeroc0d3lab.dev/current/public;
     gzip_static on;
     expires 1y;
     add_header Cache-Control public;
@@ -76,7 +76,7 @@ server{
   ssl_certificate_key /etc/ssl/zeroc0d3lab.key;
 
   server_name dev.zeroc0d3lab.com;
-  root /home/zeroc0d3/zeroc0d3-deploy/current/public;
+  root /home/deploy/zeroc0d3lab.dev/current/public;
 
   client_max_body_size 300M;
   keepalive_timeout 120;
@@ -138,13 +138,13 @@ upstream faye_server {
 }
 
 upstream production {
-  server unix:/home/deploy/rb_deploy/current/tmp/sockets/puma-production.socket fail_timeout=0;
+  server unix:/home/deploy/zeroc0d3lab/current/tmp/sockets/puma-production.socket fail_timeout=0;
 }
 
 server {
   listen 80;
   server_name zeroc0d3lab.com;
-  root /home/deploy/rb_deploy/current/public;
+  root /home/deploy/zeroc0d3lab/current/public;
 
   client_max_body_size 300M;
   keepalive_timeout 120;
@@ -164,7 +164,7 @@ server {
   proxy_send_timeout    43200000;
 
   location ~ ^/(assets)/ {
-    root /home/deploy/rb_deploy/current/public;
+    root /home/deploy/zeroc0d3lab/current/public;
     gzip_static on;
     expires 1y;
     add_header Cache-Control public;
@@ -205,7 +205,7 @@ server{
   ssl_certificate_key /etc/ssl/zeroc0d3lab.key;
 
   server_name zeroc0d3lab.com;
-  root /home/deploy/rb_deploy/current/public;
+  root /home/deploy/zeroc0d3lab/current/public;
 
   client_max_body_size 300M;
   keepalive_timeout 120;
@@ -224,7 +224,7 @@ server{
   proxy_send_timeout    43200000;
 
   location ~ ^/(assets)/ {
-    root /home/deploy/rb_deploy/public;
+    root /home/deploy/zeroc0d3lab/public;
     gzip_static on;
     expires 1y;
     add_header Cache-Control public;

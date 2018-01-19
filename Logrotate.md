@@ -7,7 +7,7 @@ Log rotation for development/staging and production
 ```
 #/etc/logrotate.conf
 
-/home/zeroc0d3/zeroc0d3-deploy/shared/log/*.log {
+/home/deploy/zeroc0d3lab.dev/shared/log/*.log {
   size 1024k
   daily
   missingok
@@ -25,7 +25,7 @@ Log rotation for development/staging and production
 ```
 #/etc/logrotate.conf
 
-/home/deploy/rb_deploy/shared/log/*.log {
+/home/deploy/zeroc0d3lab/shared/log/*.log {
   size 1024k
   daily
   missingok

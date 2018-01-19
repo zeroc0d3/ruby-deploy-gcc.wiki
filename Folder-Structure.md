@@ -5,7 +5,7 @@ After successfully deploy, your application would be look's like:
 ### Development / Staging
 ```
 .
-├── current -> /home/zeroc0d3/zeroc0d3-deploy/release/201711031754_1509706492
+├── current -> /home/deploy/zeroc0d3lab.dev/release/201711031754_1509706492
 ├── afterinstall.sh
 ├── CHANGELOG
 ├── LICENSE
@@ -22,32 +22,32 @@ After successfully deploy, your application would be look's like:
 │   ├── 201711031445_1509695138
 │   └── 201711031754_1509706492
 │       ├── config
-│       │   ├── application.yml -> /home/zeroc0d3/zeroc0d3-deploy/shared/config/database.yml
-│       │   ├── database.yml -> /home/zeroc0d3/zeroc0d3-deploy/shared/config/database.yml
-│       │   ├── mongoid.yml -> /home/zeroc0d3/zeroc0d3-deploy/shared/config/mongoid.yml
-│       │   ├── pushr-staging.yml -> /home/zeroc0d3/zeroc0d3-deploy/shared/config/pushr-staging.yml
-│       │   ├── pushr-production.yml -> /home/zeroc0d3/zeroc0d3-deploy/shared/config/pushr-production.yml
-│       │   ├── secrets.yml -> /home/zeroc0d3/zeroc0d3-deploy/shared/config/secrets.yml
-│       │   ├── sidekiq.yml -> /home/zeroc0d3/zeroc0d3-deploy/shared/config/sidekiq.yml
+│       │   ├── application.yml -> /home/deploy/zeroc0d3lab.dev/shared/config/database.yml
+│       │   ├── database.yml -> /home/deploy/zeroc0d3lab.dev/shared/config/database.yml
+│       │   ├── mongoid.yml -> /home/deploy/zeroc0d3lab.dev/shared/config/mongoid.yml
+│       │   ├── pushr-staging.yml -> /home/deploy/zeroc0d3lab.dev/shared/config/pushr-staging.yml
+│       │   ├── pushr-production.yml -> /home/deploy/zeroc0d3lab.dev/shared/config/pushr-production.yml
+│       │   ├── secrets.yml -> /home/deploy/zeroc0d3lab.dev/shared/config/secrets.yml
+│       │   ├── sidekiq.yml -> /home/deploy/zeroc0d3lab.dev/shared/config/sidekiq.yml
 │       │   ├── puma 
-│       │   │   ├── staging.rb -> /home/zeroc0d3/zeroc0d3-deploy/shared/config/puma/staging.rb
-│       │   │   └── production.rb -> /home/zeroc0d3/zeroc0d3-deploy/shared/config/puma/production.rb
+│       │   │   ├── staging.rb -> /home/deploy/zeroc0d3lab.dev/shared/config/puma/staging.rb
+│       │   │   └── production.rb -> /home/deploy/zeroc0d3lab.dev/shared/config/puma/production.rb
 │       │   └── unicorn 
-│       │       ├── staging.rb -> /home/zeroc0d3/zeroc0d3-deploy/shared/config/unicorn/staging.rb
-│       │       └── production.rb -> /home/zeroc0d3/zeroc0d3-deploy/shared/config/unicorn/production.rb
-│       ├── log -> /home/zeroc0d3/zeroc0d3-deploy/shared/log
+│       │       ├── staging.rb -> /home/deploy/zeroc0d3lab.dev/shared/config/unicorn/staging.rb
+│       │       └── production.rb -> /home/deploy/zeroc0d3lab.dev/shared/config/unicorn/production.rb
+│       ├── log -> /home/deploy/zeroc0d3lab.dev/shared/log
 │       ├── public
-│       │   ├── assets -> /home/zeroc0d3/zeroc0d3-deploy/shared/public/assets
-│       │   ├── system -> /home/zeroc0d3/zeroc0d3-deploy/shared/public/system
-│       │   └── uploads -> /home/zeroc0d3/zeroc0d3-deploy/shared/public/uploads
+│       │   ├── assets -> /home/deploy/zeroc0d3lab.dev/shared/public/assets
+│       │   ├── system -> /home/deploy/zeroc0d3lab.dev/shared/public/system
+│       │   └── uploads -> /home/deploy/zeroc0d3lab.dev/shared/public/uploads
 │       ├── tmp 
-│       │   ├── cache -> /home/zeroc0d3/zeroc0d3-deploy/shared/tmp/cache
-│       │   ├── pids -> /home/zeroc0d3/zeroc0d3-deploy/shared/tmp/pids
-│       │   └── sockets -> /home/zeroc0d3/zeroc0d3-deploy/shared/tmp/sockets
+│       │   ├── cache -> /home/deploy/zeroc0d3lab.dev/shared/tmp/cache
+│       │   ├── pids -> /home/deploy/zeroc0d3lab.dev/shared/tmp/pids
+│       │   └── sockets -> /home/deploy/zeroc0d3lab.dev/shared/tmp/sockets
 │       ├── vendor
-│       │   └── bundle -> /home/zeroc0d3/zeroc0d3-deploy/shared/vendor/bundle
-│       ├── faye.ru -> /home/zeroc0d3/zeroc0d3-deploy/shared/faye.ru
-│       └── .env -> /home/zeroc0d3/zeroc0d3-deploy/shared/.env
+│       │   └── bundle -> /home/deploy/zeroc0d3lab.dev/shared/vendor/bundle
+│       ├── faye.ru -> /home/deploy/zeroc0d3lab.dev/shared/faye.ru
+│       └── .env -> /home/deploy/zeroc0d3lab.dev/shared/.env
 └── shared
     ├── config
     │   ├── application.yml
@@ -81,7 +81,7 @@ After successfully deploy, your application would be look's like:
 ### Production
 ```
 .
-├── current -> /home/deploy/rb_deploy/release/201711031754_1509706492
+├── current -> /home/deploy/zeroc0d3lab/release/201711031754_1509706492
 ├── afterinstall.sh
 ├── CHANGELOG
 ├── LICENSE
@@ -98,32 +98,32 @@ After successfully deploy, your application would be look's like:
 │   ├── 201711031445_1509695138
 │   └── 201711031754_1509706492
 │       ├── config
-│       │   ├── application.yml -> /home/deploy/rb_deploy/shared/config/database.yml
-│       │   ├── database.yml -> /home/deploy/rb_deploy/shared/config/database.yml
-│       │   ├── mongoid.yml -> /home/deploy/rb_deploy/shared/config/mongoid.yml
-│       │   ├── pushr-staging.yml -> /home/deploy/rb_deploy/shared/config/pushr-staging.yml
-│       │   ├── pushr-production.yml -> /home/deploy/rb_deploy/shared/config/pushr-production.yml
-│       │   ├── secrets.yml -> /home/deploy/rb_deploy/shared/config/secrets.yml
-│       │   ├── sidekiq.yml -> /home/deploy/rb_deploy/shared/config/sidekiq.yml
+│       │   ├── application.yml -> /home/deploy/zeroc0d3lab/shared/config/database.yml
+│       │   ├── database.yml -> /home/deploy/zeroc0d3lab/shared/config/database.yml
+│       │   ├── mongoid.yml -> /home/deploy/zeroc0d3lab/shared/config/mongoid.yml
+│       │   ├── pushr-staging.yml -> /home/deploy/zeroc0d3lab/shared/config/pushr-staging.yml
+│       │   ├── pushr-production.yml -> /home/deploy/zeroc0d3lab/shared/config/pushr-production.yml
+│       │   ├── secrets.yml -> /home/deploy/zeroc0d3lab/shared/config/secrets.yml
+│       │   ├── sidekiq.yml -> /home/deploy/zeroc0d3lab/shared/config/sidekiq.yml
 │       │   ├── puma 
-│       │   │   ├── staging.rb -> /home/deploy/rb_deploy/shared/config/puma/staging.rb
-│       │   │   └── production.rb -> /home/deploy/rb_deploy/shared/config/puma/production.rb
+│       │   │   ├── staging.rb -> /home/deploy/zeroc0d3lab/shared/config/puma/staging.rb
+│       │   │   └── production.rb -> /home/deploy/zeroc0d3lab/shared/config/puma/production.rb
 │       │   └── unicorn 
-│       │       ├── staging.rb -> /home/deploy/rb_deploy/shared/config/unicorn/staging.rb
-│       │       └── production.rb -> /home/deploy/rb_deploy/shared/config/unicorn/production.rb
-│       ├── log -> /home/deploy/rb_deploy/shared/log
+│       │       ├── staging.rb -> /home/deploy/zeroc0d3lab/shared/config/unicorn/staging.rb
+│       │       └── production.rb -> /home/deploy/zeroc0d3lab/shared/config/unicorn/production.rb
+│       ├── log -> /home/deploy/zeroc0d3lab/shared/log
 │       ├── public
-│       │   ├── assets -> /home/deploy/rb_deploy/shared/public/assets
-│       │   ├── system -> /home/deploy/rb_deploy/shared/public/system
-│       │   └── uploads -> /home/deploy/rb_deploy/shared/public/uploads
+│       │   ├── assets -> /home/deploy/zeroc0d3lab/shared/public/assets
+│       │   ├── system -> /home/deploy/zeroc0d3lab/shared/public/system
+│       │   └── uploads -> /home/deploy/zeroc0d3lab/shared/public/uploads
 │       ├── tmp 
-│       │   ├── cache -> /home/deploy/rb_deploy/shared/tmp/cache
-│       │   ├── pids -> /home/deploy/rb_deploy/shared/tmp/pids
-│       │   └── sockets -> /home/deploy/rb_deploy/shared/tmp/sockets
+│       │   ├── cache -> /home/deploy/zeroc0d3lab/shared/tmp/cache
+│       │   ├── pids -> /home/deploy/zeroc0d3lab/shared/tmp/pids
+│       │   └── sockets -> /home/deploy/zeroc0d3lab/shared/tmp/sockets
 │       ├── vendor
-│       │   └── bundle -> /home/deploy/rb_deploy/shared/vendor/bundle
-│       ├── faye.ru -> /home/deploy/rb_deploy/shared/faye.ru
-│       └── .env -> /home/deploy/rb_deploy/shared/.env
+│       │   └── bundle -> /home/deploy/zeroc0d3lab/shared/vendor/bundle
+│       ├── faye.ru -> /home/deploy/zeroc0d3lab/shared/faye.ru
+│       └── .env -> /home/deploy/zeroc0d3lab/shared/.env
 └── shared
     ├── config
     │   ├── application.yml
