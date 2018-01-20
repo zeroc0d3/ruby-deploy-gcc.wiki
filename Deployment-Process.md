@@ -14,7 +14,7 @@
 * - [X] Migrate Database
 * - [X] Seed Database
 * - [X] Create Symlink Release -> Current
-* - [X] Service Up Server (Faye Restart, MongoDB Restart, Pushr Restart, Redis Restart, Sidekiq Restart & Unicorn Restart)
+* - [X] Service Up Server (Faye Restart, MongoDB Restart, Pushr Restart, Redis Restart, Sidekiq Restart & Puma/Unicorn Restart)
 * **FINISH**
     
 ### Deployment Rollback 
