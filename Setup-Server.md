@@ -4,7 +4,7 @@ Server Configuration for VPS (Virtual Private Server) Ubuntu version 16.04
 
 ### Setup Hosts Development / Staging
 ```
-127.0.0.1	       localhost
+127.0.0.1        localhost
 192.168.0.10     dev.zeroc0d3lab.com
 ```
 

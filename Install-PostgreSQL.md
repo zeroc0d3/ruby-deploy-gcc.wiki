@@ -40,15 +40,15 @@ chmod +x install_postgresql.sh
 sh ./install_postgresql.sh
 ```
 
-### ITE-Taxi Configuration
+### Database Configuration
 ```
 sudo -i -u postgres
-createdb ite_taxi
+createdb myapps
 psql
 
-CREATE USER deploy WITH PASSWORD 'qwerty_654123';
-ALTER USER deploy PASSWORD 'qwerty_654123';
-ALTER DATABASE ite_taxi OWNER TO deploy;
+CREATE USER deploy WITH PASSWORD 'guest_password';
+ALTER USER deploy PASSWORD 'guest_password';
+ALTER DATABASE myapps OWNER TO deploy;
 ALTER ROLE deploy SUPERUSER;
 ALTER ROLE deploy REPLICATION;
 ALTER ROLE deploy CREATEDB;
