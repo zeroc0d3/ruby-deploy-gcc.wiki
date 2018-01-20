@@ -1,15 +1,5 @@
 ## Configuration
 
-### Generate Public-Key (**without password**)
-```
-/usr/bin/ssh-keygen -t rsa -b 4096 -C "zeroc0d3.team@gmail.com" -f $HOME/.ssh/id_rsa -q -N "";
-```
-
-### Generate `pem` file
-```
-/usr/bin/openssl rsa -in ~/.ssh/id_rsa -outform pem > id_rsa.pem
-```
-
 ### Rails Configuration
 1. Clone this repository
 

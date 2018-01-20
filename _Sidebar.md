@@ -6,8 +6,25 @@
 - [[Home]]
 - [[Roadmap]]
 
+### Installations
+- [[Install-Packages]]
+- [[Setup-Server]]
+- [[Setup-Account]]
+- [[Configuration-Bash]]
+- [[Configuration-Zsh]]
+- [[Install-Bash-Theme]]
+- [[Install-Zsh-Theme]]
+- [[Install-Docker]]
+- [[Install-Memcached]]
+- [[Install-MongoDB]]
+- [[Install-MySQL]]
+- [[Install-NodeJS]]
+- [[Install-PostgreSQL]]
+- [[Install-Redis]]
+- [[Install-Ruby]]
+
 ### Configurations
-- [[Configuration]]
+- [[Configuration-App]]
 - [[Configuration-GCM]]
 - [[Configuration-Hosts]]
 - [[Configuration-Memcached]]
