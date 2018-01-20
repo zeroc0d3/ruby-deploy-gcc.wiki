@@ -4,9 +4,9 @@
 =================
 
 - [[Home]]
-- [[Dashboard]]
-- [[Folder-Structure]]
 - [[Roadmap]]
+
+### Configurations
 - [[Configuration]]
 - [[Configuration-GCM]]
 - [[Configuration-Hosts]]
@@ -16,11 +16,22 @@
 - [[Nginx-Puma]]
 - [[Nginx-Unicorn]]
 - [[Logrotate]]
-- [[Logs]]
+
+### Database
 - [[Migration]]
+- [[Maintenance]]
+
+### Deployments
 - [[Deploy]]
-- [[Deploy-Preinstall]]
+- [[Deployment-Dashboard]]
 - [[Deployment-Process]]
+- [[Deployment-Folder-Structure]]
+- [[Deploy-Preinstall]]
+
+### Logs
+- [[Logs]]
+
+### Services
 - [[Service-Faye]]
 - [[Service-GCM]]
 - [[Service-MongoDB]]
@@ -29,7 +40,8 @@
 - [[Service-Redis]]
 - [[Service-Sidekiq]]
 - [[Service-Unicorn]]
-- [[Maintenance]]
+
+### Test Unit
 - [[Test-Unit]]
 
 ### Help
