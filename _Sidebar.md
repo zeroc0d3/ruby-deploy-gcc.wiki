@@ -6,7 +6,7 @@
 - [[Home]]
 - [[Roadmap]]
 
-### Installations
+### Preparations
 - [[Install-Packages]]
 - [[Setup-Server]]
 - [[Setup-Account]]
