@@ -21,5 +21,8 @@ Alternative Ruby & Rails Deployment Tools Build With GNU C (GCC)
 ## Version
 [**Latest**](https://github.com/zeroc0d3/ruby-deploy-gcc/blob/master/VERSION)
 
+## Wiki Documents
+[**Index Page**](Index)
+
 ## License
 [**MIT License**](https://github.com/zeroc0d3/ruby-deploy-gcc/blob/master/LICENSE)
