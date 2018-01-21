@@ -15,14 +15,14 @@ Alternative Ruby & Rails Deployment Tools Build With GNU C (GCC)
   gcc version 5.4.0 20160609 (Ubuntu 5.4.0-6ubuntu1~16.04.5)  
   ```
 
+## Wiki Documents
+[**Index Page**](Index)
+
 ## Changelog
 [**Log history**](https://github.com/zeroc0d3/ruby-deploy-gcc/blob/master/CHANGELOG)
 
 ## Version
 [**Latest**](https://github.com/zeroc0d3/ruby-deploy-gcc/blob/master/VERSION)
-
-## Wiki Documents
-[**Index Page**](Index)
 
 ## License
 [**MIT License**](https://github.com/zeroc0d3/ruby-deploy-gcc/blob/master/LICENSE)
