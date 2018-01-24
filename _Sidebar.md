@@ -22,6 +22,7 @@
 - [[Install-PostgreSQL]]
 - [[Install-Redis]]
 - [[Install-Ruby]]
+- [[Install-SQLite3]]
 
 ### Configurations
 - [[Configuration-App]]

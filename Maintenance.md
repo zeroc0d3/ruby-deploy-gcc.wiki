@@ -1,5 +1,28 @@
 ## Maintenance Database
 
+### Backup / Restore SQLite3
+* Install SQLite3
+```
+## Debian / Ubuntu 
+sudo apt-get -y install sqlite3
+
+## CentOS / Fedora
+sudo yum -y install sqlite3
+```
+* Backup SQLite3
+```
+sqlite3 [db_name] .dump > [dump.sql]
+```
+* Restore SQLite3
+```
+sqlite3 [db_name] < [dump.sql]
+```
+* Recommendation Admin Tools
+```
+DBBrowser     => http://sqlitebrowser.org/
+SQLite Studio => https://sqlitestudio.pl/
+```
+
 ### Backup / Restore MySQL
 * Backup MySQL
 ```
@@ -71,5 +94,6 @@ mongorestore --host [hostname] --port [port] --username [username] --password '[
 ```
 * Recommendation Admin Tools
 ```
-robo3t => http://www.robomongo.org
+robo3t   => http://www.robomongo.org
+studio3t => https://studio3t.com/
 ```
