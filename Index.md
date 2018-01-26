@@ -22,13 +22,17 @@
 - [[Install-PostgreSQL]]
 - [[Install-Redis]]
 - [[Install-Ruby]]
+- [[Install-SQLite3]]
 
 ### Configurations
 - [[Configuration-App]]
 - [[Configuration-GCM]]
 - [[Configuration-Hosts]]
 - [[Configuration-Memcached]]
+- [[Configuration-MongoDB]]
+- [[Configuration-PostgreSQL]]
 - [[Configuration-Puma]]
+- [[Configuration-Swap]]
 - [[Configuration-Unicorn]]
 - [[Nginx-Puma]]
 - [[Nginx-Unicorn]]

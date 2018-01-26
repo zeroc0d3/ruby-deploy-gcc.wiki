@@ -51,7 +51,7 @@ pg_dump --dbname=postgresql://[user_db]:[password]@[hostname]:[port]/[db_name] >
 * Restore Postgresql
 ```
 sudo -i -u postgres
-psql -h [hostname] -U [user_db] -W [db_name] < [dump.sql]    # (Type your password after ENTER)
+psql -h [hostname] -p [port] -U [user_db] -W [db_name] < [dump.sql]    # (Type your password after ENTER)
 ```
 * Port PostgreSQL
 ```

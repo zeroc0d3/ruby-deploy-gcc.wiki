@@ -10,7 +10,7 @@ Install Memcached for Ubuntu version 16.04
 #!/usr/bin/env sh
 
 ##### STOP MEMCACHED SERVICE (if exist) #####
-ps aux | grep -i mongod | awk {'print $2'} | sudo xargs kill -9
+ps aux | grep -i memcached | awk {'print $2'} | sudo xargs kill -9
 
 ##### INSTALL MEMCACHED #####
 sudo apt-get -y update
