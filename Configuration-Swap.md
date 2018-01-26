@@ -77,6 +77,25 @@ vm.swappiness=10
 vm.vfs_cache_pressure=50
 ```
 
+* Remounting all partition & swap
+```
+sudo mount -a
+```
+
+* View free memory
+```
+sudo free -m
+-------
+              total        used        free      shared  buff/cache   available
+Mem:          16046         139       15152          20         753       15568
+Swap:         32767           0       32767
+
+sudo free -h
+-------
+Mem:            15G        141M         14G         20M        754M         15G
+Swap:           31G          0B         31G
+```
+
 ### Notes
 * References:
 [Digital Ocean - Swap](https://www.digitalocean.com/community/tutorials/how-to-add-swap-space-on-ubuntu-16-04)
