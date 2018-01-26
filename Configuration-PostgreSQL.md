@@ -37,7 +37,7 @@ sudo mv /var/lib/postgresql/9.6/main /var/lib/postgresql/9.6/main.bak
 sudo nano /etc/postgresql/9.6/main/postgresql.conf
 ------
 . . .
-data_directory = '/home/deploy/database/postgresql/9.5/main'
+data_directory = '/home/deploy/database/postgresql/9.6/main'
 . . .
 ```
 
