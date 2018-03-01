@@ -82,7 +82,7 @@ production:
 default: &default
   adapter: postgresql
   encoding: utf8
-  pool: <%= ENV.fetch("RAILS_MAX_THREADS") { 10 } %>
+  pool: 10 
 
 development:
   <<: *default
