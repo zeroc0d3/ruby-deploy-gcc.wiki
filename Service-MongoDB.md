@@ -2,7 +2,7 @@
 
 * Running MongoDB
 ```
-sudo mongod --fork --logpath [path_log_mongodb]
+sudo mongod --fork --config /etc/mongod.conf --logpath [path_log_mongodb]
 ```
 
 * Stop MongoDB
