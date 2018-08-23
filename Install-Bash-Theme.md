@@ -35,3 +35,9 @@ chmod +x install_bash.sh
 ```
 sh ./install_bash.sh
 ```
+
+### Change Default To `bash`
+```
+$ chsh
+enter: /bin/bash
+```
