@@ -33,3 +33,9 @@ chmod +x install_zsh.sh
 ```
 sh ./install_zsh.sh
 ```
+
+### Change Default To `zsh`
+```
+$ chsh
+enter: /bin/zsh
+```
