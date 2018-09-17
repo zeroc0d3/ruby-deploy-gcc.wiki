@@ -199,4 +199,37 @@ if [ -d "$NVM_ROOT" ]
 then
   [ -s "$NVM_ROOT/nvm.sh" ] && . "$NVM_ROOT/nvm.sh"  # This loads nvm
 fi
+
+### TMUX ###
+# export TMUX_TMPDIR=~/.tmux/tmp
+
+### JAVA PATH ###
+# JAVA_HOME="/usr/lib/jvm/java-8-oracle"
+# JRE_HOME="/usr/lib/jvm/java-8-oracle/jre"
+# JAVA_HOME=/usr/lib/jvm/jdk1.8.0_121
+# JRE_HOME=/usr/lib/jvm/jdk.1.8.0_121/jre
+# PATH=$PATH:$HOME/bin:$JAVA_HOME/bin:$JRE_HOME/bin
+# export JAVA_HOME
+# export JRE_HOME
+# export PATH
+
+### GO-Lang $GOPATH ###
+export GOPATH=$HOME/go
+export GOROOT=/usr/local/go
+export PATH=$PATH:$GOROOT/bin:$GOPATH/bin
+
+### Docker ###
+export DOCKER_CLIENT_TIMEOUT=300
+export COMPOSE_HTTP_TIMEOUT=300
+
+### Path pyenv (Python Version Manager) ###
+export PYENV_ROOT="$HOME/.pyenv"
+export PATH="$PYENV_ROOT/bin:$PATH"
+
+if [ -d "$PYENV_ROOT" ]
+then
+  # echo -e 'if command -v pyenv 1>/dev/null 2>&1; then\n  eval "$(pyenv init -)"\nfi'
+  eval "$(pyenv init -)"
+fi
+[ -f ~/.fzf.bash ] && source ~/.fzf.bash
 ```
