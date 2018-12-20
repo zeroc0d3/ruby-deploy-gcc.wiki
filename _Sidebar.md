@@ -28,6 +28,7 @@
 - [[Configuration-App]]
 - [[Configuration-GCM]]
 - [[Configuration-Hosts]]
+- [[Configuration-Fstab]]
 - [[Configuration-Memcached]]
 - [[Configuration-MongoDB]]
 - [[Configuration-PostgreSQL]]
